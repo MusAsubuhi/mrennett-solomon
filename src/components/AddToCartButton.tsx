@@ -1,6 +1,7 @@
 "use client";
 import { track } from "@/lib/analytics";
 import { useCart } from "@/lib/cart";
+import { lineKey } from "@/lib/catalog";
 import type { Product } from "@/lib/types";
 import { Button } from "./Button";
 
@@ -30,7 +31,7 @@ export function AddToCartButton({
       className={className}
       aria-label={`${label}: ${product.name}, ${product.scentName}`}
       onClick={() => {
-        add(product.id, qty, `${product.name}, ${product.scentName}`);
+        add(lineKey(product), qty, `${product.name}, ${product.scentName}`);
         track("add_to_cart", { product: product.id });
         if (openDrawer) setOpen(true);
       }}

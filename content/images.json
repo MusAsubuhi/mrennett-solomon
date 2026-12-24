@@ -1,31 +1,31 @@
 {
   "brand.logo-gold": {
     "src": "/brand/logo-gold.svg",
-    "alt": "Mrennett",
+    "alt": "Solo's",
     "ratio": "5/1",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 400,
     "required": true,
-    "description": "Mrennett wordmark in gold serif, transparent SVG",
+    "description": "Solo's wordmark in gold serif, transparent SVG",
     "showWhilePlaceholder": true,
     "note": "Draft wordmark made for the build. Replace with the real logo artwork."
   },
   "brand.logo-violet": {
     "src": "/brand/logo-violet.svg",
-    "alt": "Mrennett",
+    "alt": "Solo's",
     "ratio": "5/1",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 400,
     "required": true,
-    "description": "Mrennett wordmark in violet serif, transparent SVG",
+    "description": "Solo's wordmark in violet serif, transparent SVG",
     "showWhilePlaceholder": true,
     "note": "Draft wordmark made for the build. Replace with the real logo artwork."
   },
   "brand.favicon": {
     "src": "/brand/favicon-512.png",
-    "alt": "Mrennett icon, a gold M on violet",
+    "alt": "Solo's icon, a gold S on violet",
     "ratio": "1/1",
     "focal": "50% 50%",
     "status": "placeholder",
@@ -37,7 +37,7 @@
   },
   "brand.og": {
     "src": "/images/brand/og.jpg",
-    "alt": "Mrennett. Your moment, Mrennett.",
+    "alt": "Solo's. Your moment, Solo's.",
     "ratio": "1200/630",
     "focal": "50% 50%",
     "status": "placeholder",
@@ -61,7 +61,7 @@
   },
   "reference.concept": {
     "src": "/reference/solos-concept.jpg",
-    "alt": "The owner's concept image of the four products (its labels still show the earlier working name)",
+    "alt": "The owner's concept image of the four Solo's products",
     "ratio": "3/2",
     "focal": "50% 50%",
     "status": "placeholder",
@@ -71,17 +71,17 @@
     "description": "The owner's concept image, for development only. Lives in /reference, not shown on the site."
   },
   "home.hero": {
-    "src": "/images/home/hero.jpg",
-    "alt": "Mrennett shower gel, hand wash, fabric softener and reed diffuser on a wooden table by a sunlit garden window",
+    "src": "/images/products/hero.jpg",
+    "alt": "Solo's bottles of shower gel, hand wash and fabric softener",
     "ratio": "16/9",
-    "focal": "50% 45%",
+    "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 2400,
     "required": true,
     "mobileRatio": "4/5",
     "description": "The four products grouped on a wooden surface beside a sunlit garden window",
     "showWhilePlaceholder": true,
-    "note": "Reference concept image used until real photography is ready"
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "home.hero-video": {
     "src": "/images/home/hero.mp4",
@@ -95,44 +95,52 @@
     "decorative": true
   },
   "home.moment.shower": {
-    "src": "/images/home/moment-shower.jpg",
-    "alt": "Bathroom or shower setting with the shower gel, steam and a towel",
+    "src": "/images/products/lavender-1000.jpg",
+    "alt": "Solo's Lavender & Orchid shower gel",
     "ratio": "4/5",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 1200,
     "required": true,
-    "description": "Bathroom or shower setting with the shower gel, steam and a towel"
+    "description": "Bathroom or shower setting with the shower gel, steam and a towel",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "home.moment.hands": {
-    "src": "/images/home/moment-hands.jpg",
-    "alt": "Hands lathering with the hand wash at a basin",
+    "src": "/images/products/lemon-500.jpg",
+    "alt": "Solo's lemon hand wash",
     "ratio": "4/5",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 1200,
     "required": true,
-    "description": "Hands lathering with the hand wash at a basin"
+    "description": "Hands lathering with the hand wash at a basin",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "home.moment.laundry": {
-    "src": "/images/home/moment-laundry.jpg",
-    "alt": "Folded soft linen and the fabric softener in a bright laundry area",
+    "src": "/images/products/softener-750.jpg",
+    "alt": "Solo's Lavender Comfort fabric softener",
     "ratio": "4/5",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 1200,
     "required": true,
-    "description": "Folded soft linen and the fabric softener in a bright laundry area"
+    "description": "Folded soft linen and the fabric softener in a bright laundry area",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "home.moment.home": {
-    "src": "/images/home/moment-home.jpg",
-    "alt": "The reed diffuser on a shelf or side table in a calm living space",
+    "src": "/images/products/diffuser-100.jpg",
+    "alt": "Solo's Eucalyptus & Sage reed diffuser",
     "ratio": "4/5",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 1200,
     "required": true,
-    "description": "The reed diffuser on a shelf or side table in a calm living space"
+    "description": "The reed diffuser on a shelf or side table in a calm living space",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "scent.lavender": {
     "src": "/images/scents/lavender.jpg",
@@ -195,24 +203,28 @@
     "description": "Close-up of sage leaves"
   },
   "home.bundle": {
-    "src": "/images/home/bundle.jpg",
-    "alt": "Flat-lay of all four products with botanicals",
+    "src": "/images/products/family.jpg",
+    "alt": "The Solo's product family",
     "ratio": "3/2",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 1800,
     "required": true,
-    "description": "Flat-lay of all four products with botanicals"
+    "description": "Flat-lay of all four products with botanicals",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "home.story": {
-    "src": "/images/home/story.jpg",
-    "alt": "Portrait of the founder or maker at work, in natural light",
+    "src": "/images/products/boss-scene.jpg",
+    "alt": "Solo's Big Boss shower gel",
     "ratio": "4/5",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 1200,
     "required": true,
-    "description": "Portrait of the founder or maker at work, in natural light"
+    "description": "Portrait of the founder or maker at work, in natural light",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "home.proof.1": {
     "src": "/images/home/proof-1.jpg",
@@ -308,14 +320,16 @@
     "note": "Home page teaser. Falls back to the post's own cover slot when this one is a placeholder."
   },
   "product.shower-gel.packshot": {
-    "src": "/images/products/shower-gel-packshot.jpg",
-    "alt": "Shower Gel, single product, front on, seamless cream background, soft shadow",
-    "ratio": "1/1",
+    "src": "/images/products/lavender-500.jpg",
+    "alt": "Solo's Shower Gel, Lavender & Orchid",
+    "ratio": "4/5",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 2000,
     "required": true,
-    "description": "Shower Gel, single product, front on, seamless cream background, soft shadow"
+    "description": "Shower Gel, single product, front on, seamless cream background, soft shadow",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "product.shower-gel.label-detail": {
     "src": "/images/products/shower-gel-label.jpg",
@@ -348,14 +362,16 @@
     "description": "Hands or a person using the Shower Gel, face optional"
   },
   "product.hand-wash.packshot": {
-    "src": "/images/products/hand-wash-packshot.jpg",
-    "alt": "Hand Wash, single product, front on, seamless cream background, soft shadow",
-    "ratio": "1/1",
+    "src": "/images/products/jasmine-300.jpg",
+    "alt": "Solo's Hand Wash, Jasmine & Apple Blossom",
+    "ratio": "4/5",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 2000,
     "required": true,
-    "description": "Hand Wash, single product, front on, seamless cream background, soft shadow"
+    "description": "Hand Wash, single product, front on, seamless cream background, soft shadow",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "product.hand-wash.label-detail": {
     "src": "/images/products/hand-wash-label.jpg",
@@ -388,14 +404,16 @@
     "description": "Hands or a person using the Hand Wash, face optional"
   },
   "product.fabric-softener.packshot": {
-    "src": "/images/products/fabric-softener-packshot.jpg",
-    "alt": "Fabric Softener, single product, front on, seamless cream background, soft shadow",
-    "ratio": "1/1",
+    "src": "/images/products/softener-750.jpg",
+    "alt": "Solo's Fabric Softener, Lavender Comfort",
+    "ratio": "4/5",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 2000,
     "required": true,
-    "description": "Fabric Softener, single product, front on, seamless cream background, soft shadow"
+    "description": "Fabric Softener, single product, front on, seamless cream background, soft shadow",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "product.fabric-softener.label-detail": {
     "src": "/images/products/fabric-softener-label.jpg",
@@ -428,14 +446,16 @@
     "description": "Hands or a person using the Fabric Softener, face optional"
   },
   "product.home-scent.packshot": {
-    "src": "/images/products/home-scent-packshot.jpg",
-    "alt": "Reed Diffuser, single product, front on, seamless cream background, soft shadow",
-    "ratio": "1/1",
+    "src": "/images/products/diffuser-100.jpg",
+    "alt": "Solo's Home Scent, Reed Diffuser, Eucalyptus & Sage",
+    "ratio": "4/5",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 2000,
     "required": true,
-    "description": "Reed Diffuser, single product, front on, seamless cream background, soft shadow"
+    "description": "Reed Diffuser, single product, front on, seamless cream background, soft shadow",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "product.home-scent.label-detail": {
     "src": "/images/products/home-scent-label.jpg",
@@ -468,54 +488,64 @@
     "description": "Hands or a person using the Reed Diffuser, face optional"
   },
   "moment.shower.hero": {
-    "src": "/images/moments/shower-hero.jpg",
-    "alt": "Wide, airy bathroom scene with the shower gel",
+    "src": "/images/products/shower.jpg",
+    "alt": "Solo's shower gel in a bathroom",
     "ratio": "16/9",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 2000,
     "required": true,
-    "description": "Wide, airy bathroom scene with the shower gel"
+    "description": "Wide, airy bathroom scene with the shower gel",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "moment.hands.hero": {
-    "src": "/images/moments/hands-hero.jpg",
-    "alt": "Basin and hand wash with window light",
+    "src": "/images/products/kitchen.jpg",
+    "alt": "Solo's hand wash in a kitchen",
     "ratio": "16/9",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 2000,
     "required": true,
-    "description": "Basin and hand wash with window light"
+    "description": "Basin and hand wash with window light",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "moment.laundry.hero": {
-    "src": "/images/moments/laundry-hero.jpg",
-    "alt": "Line-dried or folded linens with the fabric softener",
+    "src": "/images/products/family.jpg",
+    "alt": "Solo's fabric softener with the range",
     "ratio": "16/9",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 2000,
     "required": true,
-    "description": "Line-dried or folded linens with the fabric softener"
+    "description": "Line-dried or folded linens with the fabric softener",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "moment.home.hero": {
-    "src": "/images/moments/home-hero.jpg",
-    "alt": "Living space with the diffuser and eucalyptus",
+    "src": "/images/products/hero.jpg",
+    "alt": "The Solo's range",
     "ratio": "16/9",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 2000,
     "required": true,
-    "description": "Living space with the diffuser and eucalyptus"
+    "description": "Living space with the diffuser and eucalyptus",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "ritual.box": {
-    "src": "/images/ritual/box.jpg",
-    "alt": "Gift box or ribbon-tied set of the products",
+    "src": "/images/products/family.jpg",
+    "alt": "The Solo's product family",
     "ratio": "3/2",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 1800,
     "required": true,
-    "description": "Gift box or ribbon-tied set of the products"
+    "description": "Gift box or ribbon-tied set of the products",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "ritual.card": {
     "src": "/images/ritual/card.jpg",
@@ -528,14 +558,16 @@
     "description": "Hand-written gift card beside a product"
   },
   "about.hero": {
-    "src": "/images/about/hero.jpg",
-    "alt": "Wide image of the workspace, ingredients or garden",
+    "src": "/images/products/kitchen.jpg",
+    "alt": "Solo's hand wash in a kitchen",
     "ratio": "16/9",
     "focal": "50% 50%",
     "status": "placeholder",
     "minWidth": 2000,
     "required": true,
-    "description": "Wide image of the workspace, ingredients or garden"
+    "description": "Wide image of the workspace, ingredients or garden",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   },
   "about.maker": {
     "src": "/images/about/maker.jpg",
@@ -606,5 +638,545 @@
     "minWidth": 1200,
     "required": true,
     "description": "Cover image for the journal post \"a calm evening routine\""
+  },
+  "product.shower-gel.size-500": {
+    "src": "/images/products/lavender-500.jpg",
+    "alt": "Solo's Shower Gel, Lavender & Orchid, 500 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Lavender & Orchid, 500 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel.size-750": {
+    "src": "/images/products/lavender-750.jpg",
+    "alt": "Solo's Shower Gel, Lavender & Orchid, 750 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Lavender & Orchid, 750 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel.size-1000": {
+    "src": "/images/products/lavender-1000.jpg",
+    "alt": "Solo's Shower Gel, Lavender & Orchid, 1 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Lavender & Orchid, 1 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel.size-5000": {
+    "src": "/images/products/lavender-5000.jpg",
+    "alt": "Solo's Shower Gel, Lavender & Orchid, 5 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Lavender & Orchid, 5 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-pink.packshot": {
+    "src": "/images/products/pink-500.jpg",
+    "alt": "Solo's Shower Gel, Pink Chiffon",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Pink Chiffon, packshot",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-pink.label-detail": {
+    "src": "/images/products/shower-gel-pink-label-detail.jpg",
+    "alt": "Solo's Shower Gel, Pink Chiffon, label-detail",
+    "ratio": "1/1",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Pink Chiffon, label-detail"
+  },
+  "product.shower-gel-pink.lifestyle": {
+    "src": "/images/products/shower-gel-pink-lifestyle.jpg",
+    "alt": "Solo's Shower Gel, Pink Chiffon, lifestyle",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Pink Chiffon, lifestyle"
+  },
+  "product.shower-gel-pink.in-use": {
+    "src": "/images/products/shower-gel-pink-in-use.jpg",
+    "alt": "Solo's Shower Gel, Pink Chiffon, in-use",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Pink Chiffon, in-use"
+  },
+  "product.shower-gel-pink.size-500": {
+    "src": "/images/products/pink-500.jpg",
+    "alt": "Solo's Shower Gel, Pink Chiffon, 500 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Pink Chiffon, 500 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-pink.size-750": {
+    "src": "/images/products/pink-750.jpg",
+    "alt": "Solo's Shower Gel, Pink Chiffon, 750 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Pink Chiffon, 750 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-pink.size-1000": {
+    "src": "/images/products/pink-1000.jpg",
+    "alt": "Solo's Shower Gel, Pink Chiffon, 1 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Pink Chiffon, 1 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-pink.size-5000": {
+    "src": "/images/products/pink-5000.jpg",
+    "alt": "Solo's Shower Gel, Pink Chiffon, 5 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Pink Chiffon, 5 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-passion.packshot": {
+    "src": "/images/products/passion-500.jpg",
+    "alt": "Solo's Shower Gel, Sweet Passion",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Sweet Passion, packshot",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-passion.label-detail": {
+    "src": "/images/products/shower-gel-passion-label-detail.jpg",
+    "alt": "Solo's Shower Gel, Sweet Passion, label-detail",
+    "ratio": "1/1",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Sweet Passion, label-detail"
+  },
+  "product.shower-gel-passion.lifestyle": {
+    "src": "/images/products/shower-gel-passion-lifestyle.jpg",
+    "alt": "Solo's Shower Gel, Sweet Passion, lifestyle",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Sweet Passion, lifestyle"
+  },
+  "product.shower-gel-passion.in-use": {
+    "src": "/images/products/shower-gel-passion-in-use.jpg",
+    "alt": "Solo's Shower Gel, Sweet Passion, in-use",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Sweet Passion, in-use"
+  },
+  "product.shower-gel-passion.size-500": {
+    "src": "/images/products/passion-500.jpg",
+    "alt": "Solo's Shower Gel, Sweet Passion, 500 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Sweet Passion, 500 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-passion.size-750": {
+    "src": "/images/products/passion-750.jpg",
+    "alt": "Solo's Shower Gel, Sweet Passion, 750 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Sweet Passion, 750 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-passion.size-1000": {
+    "src": "/images/products/passion-1000.jpg",
+    "alt": "Solo's Shower Gel, Sweet Passion, 1 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Sweet Passion, 1 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-passion.size-5000": {
+    "src": "/images/products/passion-5000.jpg",
+    "alt": "Solo's Shower Gel, Sweet Passion, 5 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Sweet Passion, 5 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-boss.packshot": {
+    "src": "/images/products/boss-500.jpg",
+    "alt": "Solo's Shower Gel, Big Boss",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Big Boss, packshot",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-boss.label-detail": {
+    "src": "/images/products/shower-gel-boss-label-detail.jpg",
+    "alt": "Solo's Shower Gel, Big Boss, label-detail",
+    "ratio": "1/1",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Big Boss, label-detail"
+  },
+  "product.shower-gel-boss.lifestyle": {
+    "src": "/images/products/shower-gel-boss-lifestyle.jpg",
+    "alt": "Solo's Shower Gel, Big Boss, lifestyle",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Big Boss, lifestyle"
+  },
+  "product.shower-gel-boss.in-use": {
+    "src": "/images/products/shower-gel-boss-in-use.jpg",
+    "alt": "Solo's Shower Gel, Big Boss, in-use",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Big Boss, in-use"
+  },
+  "product.shower-gel-boss.size-500": {
+    "src": "/images/products/boss-500.jpg",
+    "alt": "Solo's Shower Gel, Big Boss, 500 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Big Boss, 500 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-boss.size-750": {
+    "src": "/images/products/boss-750.jpg",
+    "alt": "Solo's Shower Gel, Big Boss, 750 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Big Boss, 750 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-boss.size-1000": {
+    "src": "/images/products/boss-1000.jpg",
+    "alt": "Solo's Shower Gel, Big Boss, 1 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Big Boss, 1 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-boss.size-5000": {
+    "src": "/images/products/boss-5000.jpg",
+    "alt": "Solo's Shower Gel, Big Boss, 5 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Big Boss, 5 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-bubble.packshot": {
+    "src": "/images/products/bubble-500.jpg",
+    "alt": "Solo's Shower Gel, Bubble Fun",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Bubble Fun, packshot",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-bubble.label-detail": {
+    "src": "/images/products/shower-gel-bubble-label-detail.jpg",
+    "alt": "Solo's Shower Gel, Bubble Fun, label-detail",
+    "ratio": "1/1",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Bubble Fun, label-detail"
+  },
+  "product.shower-gel-bubble.lifestyle": {
+    "src": "/images/products/shower-gel-bubble-lifestyle.jpg",
+    "alt": "Solo's Shower Gel, Bubble Fun, lifestyle",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Bubble Fun, lifestyle"
+  },
+  "product.shower-gel-bubble.in-use": {
+    "src": "/images/products/shower-gel-bubble-in-use.jpg",
+    "alt": "Solo's Shower Gel, Bubble Fun, in-use",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Shower Gel, Bubble Fun, in-use"
+  },
+  "product.shower-gel-bubble.size-500": {
+    "src": "/images/products/bubble-500.jpg",
+    "alt": "Solo's Shower Gel, Bubble Fun, 500 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Bubble Fun, 500 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-bubble.size-750": {
+    "src": "/images/products/bubble-750.jpg",
+    "alt": "Solo's Shower Gel, Bubble Fun, 750 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Bubble Fun, 750 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-bubble.size-1000": {
+    "src": "/images/products/bubble-1000.jpg",
+    "alt": "Solo's Shower Gel, Bubble Fun, 1 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Bubble Fun, 1 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.shower-gel-bubble.size-5000": {
+    "src": "/images/products/bubble-5000.jpg",
+    "alt": "Solo's Shower Gel, Bubble Fun, 5 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Shower Gel, Bubble Fun, 5 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.hand-wash-lemon.packshot": {
+    "src": "/images/products/lemon-500.jpg",
+    "alt": "Solo's Hand Wash, Lemon",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Hand Wash, Lemon, packshot",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.hand-wash-lemon.label-detail": {
+    "src": "/images/products/hand-wash-lemon-label-detail.jpg",
+    "alt": "Solo's Hand Wash, Lemon, label-detail",
+    "ratio": "1/1",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Hand Wash, Lemon, label-detail"
+  },
+  "product.hand-wash-lemon.lifestyle": {
+    "src": "/images/products/hand-wash-lemon-lifestyle.jpg",
+    "alt": "Solo's Hand Wash, Lemon, lifestyle",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Hand Wash, Lemon, lifestyle"
+  },
+  "product.hand-wash-lemon.in-use": {
+    "src": "/images/products/hand-wash-lemon-in-use.jpg",
+    "alt": "Solo's Hand Wash, Lemon, in-use",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Hand Wash, Lemon, in-use"
+  },
+  "product.hand-wash-lemon.size-500": {
+    "src": "/images/products/lemon-500.jpg",
+    "alt": "Solo's Hand Wash, Lemon, 500 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Hand Wash, Lemon, 500 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.hand-wash-lemon.size-1000": {
+    "src": "/images/products/lemon-1000.jpg",
+    "alt": "Solo's Hand Wash, Lemon, 1 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Hand Wash, Lemon, 1 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.hand-wash-pineapple.packshot": {
+    "src": "/images/products/pineapple-500.jpg",
+    "alt": "Solo's Hand Wash, Pineapple",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Hand Wash, Pineapple, packshot",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.hand-wash-pineapple.label-detail": {
+    "src": "/images/products/hand-wash-pineapple-label-detail.jpg",
+    "alt": "Solo's Hand Wash, Pineapple, label-detail",
+    "ratio": "1/1",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Hand Wash, Pineapple, label-detail"
+  },
+  "product.hand-wash-pineapple.lifestyle": {
+    "src": "/images/products/hand-wash-pineapple-lifestyle.jpg",
+    "alt": "Solo's Hand Wash, Pineapple, lifestyle",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Hand Wash, Pineapple, lifestyle"
+  },
+  "product.hand-wash-pineapple.in-use": {
+    "src": "/images/products/hand-wash-pineapple-in-use.jpg",
+    "alt": "Solo's Hand Wash, Pineapple, in-use",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 1600,
+    "required": false,
+    "description": "Solo's Hand Wash, Pineapple, in-use"
+  },
+  "product.hand-wash-pineapple.size-500": {
+    "src": "/images/products/pineapple-500.jpg",
+    "alt": "Solo's Hand Wash, Pineapple, 500 mL",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Hand Wash, Pineapple, 500 mL",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
+  },
+  "product.hand-wash-pineapple.size-1000": {
+    "src": "/images/products/pineapple-1000.jpg",
+    "alt": "Solo's Hand Wash, Pineapple, 1 L",
+    "ratio": "4/5",
+    "focal": "50% 50%",
+    "status": "placeholder",
+    "minWidth": 2000,
+    "required": false,
+    "description": "Solo's Hand Wash, Pineapple, 1 L",
+    "showWhilePlaceholder": true,
+    "note": "Client-supplied image (looks like a mock-up). Replace with real photography, then set status to final."
   }
 }

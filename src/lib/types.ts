@@ -1,6 +1,8 @@
 export type Place = "shower" | "hands" | "laundry" | "home";
 export type MoodId = "calm" | "bright" | "fresh";
 
+export type SizeOption = { label: string; price: number | null; priceConfirmed: boolean; image: string };
+
 export type Product = {
   id: string;
   slug: string;
@@ -8,6 +10,8 @@ export type Product = {
   scentName: string;
   place: Place;
   sizeLabel: string;
+  /** Optional size choices. The first one matches sizeLabel. */
+  sizes?: SizeOption[];
   moods: MoodId[];
   price: number | null; // null shows "Ask for price"
   priceConfirmed: boolean;
@@ -81,6 +85,7 @@ export type ProductView = {
   product: Product;
   packshot: ResolvedSlot;
   lifestyle: ResolvedSlot;
+  sizeShots: Record<string, ResolvedSlot>; // by size label
 };
 
 export type JournalPost = {

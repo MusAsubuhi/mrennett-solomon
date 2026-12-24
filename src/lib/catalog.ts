@@ -34,7 +34,7 @@ export function productTitle(p: Product): string {
 
 /** Neutral description used for SEO / sharing when no copy has been supplied. No claims. */
 export function fallbackDescription(p: Product): string {
-  return `Mrennett ${p.name} in ${p.scentName}, ${p.sizeLabel}.`;
+  return `Solo's ${p.name} in ${p.scentName}, ${p.sizeLabel}.`;
 }
 
 /** Two other products: same mood first, then a different place. */
@@ -43,4 +43,24 @@ export function pairsWith(all: Product[], p: Product): Product[] {
   const score = (o: Product) =>
     (o.moods.some((m) => p.moods.includes(m)) ? 2 : 0) + (o.place !== p.place ? 1 : 0);
   return [...others].sort((a, b) => score(b) - score(a)).slice(0, 2);
+}
+
+/** The product as sold in one size: that size's label and price replace the defaults. */
+export function variant(p: Product, label?: string): Product {
+  const size = p.sizes?.find((s) => s.label === label);
+  return size ? { ...p, sizeLabel: size.label, price: size.price, priceConfirmed: size.priceConfirmed } : p;
+}
+
+/** Cart key: the product id, plus the size when the product comes in several. */
+export function lineKey(p: Product): string {
+  return p.sizes?.length ? `${p.id}@${p.sizeLabel}` : p.id;
+}
+
+export function parseLineKey(key: string): { id: string; size?: string } {
+  const [id, size] = key.split("@");
+  return { id, size };
+}
+
+export function sizeRange(p: Product): string {
+  return p.sizes && p.sizes.length > 1 ? `${p.sizes[0].label} to ${p.sizes[p.sizes.length - 1].label}` : p.sizeLabel;
 }

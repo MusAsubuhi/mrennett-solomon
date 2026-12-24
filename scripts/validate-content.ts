@@ -30,6 +30,9 @@ run("products", () => {
     for (const [k, slot] of Object.entries(p.images)) {
       if (!images[slot]) problems.push(`content/products.json: product "${p.id}" uses image slot "${slot}" (${k}) which is not in content/images.json`);
     }
+    for (const s of p.sizes ?? []) {
+      if (!images[s.image]) problems.push(`content/products.json: product "${p.id}" size "${s.label}" uses missing image slot "${s.image}"`);
+    }
   }
 });
 run("places", () => {

@@ -10,7 +10,7 @@ import { ProductActions } from "@/components/ProductActions";
 import { ProductCard } from "@/components/ProductCard";
 import { ScentNotes } from "@/components/ScentNotes";
 import { Section, SectionHeading } from "@/components/Section";
-import { fallbackDescription, hasPrice, pairsWith, priceLabel, productTitle } from "@/lib/catalog";
+import { fallbackDescription, hasPrice, pairsWith, productTitle } from "@/lib/catalog";
 import { getPlaces, getProduct, getProducts, getSite } from "@/lib/content";
 import { SHOW_DEV_HINTS, CURRENCY } from "@/lib/env";
 import { getProductViews, resolveSlot } from "@/lib/images";
@@ -49,8 +49,11 @@ export default async function ProductPage({ params }: Props) {
   const pairs = pairsWith(all, p).map((o) => viewsById.get(o.id)!);
 
   // Gallery: in production show only pictures that exist (or one placeholder if none do).
+  const packs: GalleryItem[] = p.sizes?.length
+    ? p.sizes.map((s) => ({ slot: resolveSlot(s.image), label: `the ${s.label} pack` }))
+    : [{ slot: resolveSlot(p.images.packshot), label: "the pack" }];
   const items: GalleryItem[] = [
-    { slot: resolveSlot(p.images.packshot), label: "the pack" },
+    ...packs,
     { slot: resolveSlot(p.images.labelDetail), label: "label detail" },
     { slot: resolveSlot(p.images.lifestyle), label: "in its place" },
     { slot: resolveSlot(p.images.inUse), label: "in use" },
@@ -147,15 +150,12 @@ export default async function ProductPage({ params }: Props) {
           )}
           <h1 className="mt-1 text-5xl md:text-6xl">{p.name}</h1>
           <p className="mt-1 font-display text-3xl italic text-violet-700">{p.scentName}</p>
-          <p className="mt-3 text-lg">
-            {p.sizeLabel} · <span className="font-medium">{priceLabel(p)}</span>
-          </p>
 
           <div className="mt-4">
             <ScentNotes product={p} />
           </div>
 
-          {desc ? <p className="prose-mrennett mt-5">{desc}</p> : SHOW_DEV_HINTS && <NeededBox className="mt-5" label={todoLabel(p.shortDescription)} />}
+          {desc ? <p className="prose-solos mt-5">{desc}</p> : SHOW_DEV_HINTS && <NeededBox className="mt-5" label={todoLabel(p.shortDescription)} />}
 
           {p.claims.length > 0 && (
             <ul className="mt-4 list-disc pl-5">

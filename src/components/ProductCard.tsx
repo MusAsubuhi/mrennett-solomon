@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { priceLabel, productTitle } from "@/lib/catalog";
+import { priceLabel, productTitle, sizeRange } from "@/lib/catalog";
 import type { ProductView } from "@/lib/types";
 import { AddToCartButton } from "./AddToCartButton";
 import { SlotView } from "./SlotView";
@@ -37,7 +37,7 @@ export function ProductCard({
           </Link>
         </h3>
         <p className="text-sm">
-          {p.sizeLabel} · {priceLabel(p)}
+          {sizeRange(p)} · {priceLabel(p)}
         </p>
         <div className="mt-3 pt-1">
           <AddToCartButton product={p} variant="secondary" tone={tone} />

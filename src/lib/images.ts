@@ -46,5 +46,6 @@ export function getProductViews(): ProductView[] {
     product,
     packshot: resolveSlot(product.images.packshot),
     lifestyle: resolveSlot(product.images.lifestyle),
+    sizeShots: Object.fromEntries((product.sizes ?? []).map((s) => [s.label, resolveSlot(s.image)])),
   }));
 }

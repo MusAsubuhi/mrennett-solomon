@@ -2,7 +2,7 @@
 import { useEffect } from "react";
 import { useCart } from "@/lib/cart";
 import { useMounted } from "@/lib/useMounted";
-import { formatMoney, hasPrice, productTitle } from "@/lib/catalog";
+import { formatMoney, hasPrice, parseLineKey, productTitle, variant } from "@/lib/catalog";
 import type { Product } from "@/lib/types";
 import { Button } from "./Button";
 
@@ -13,8 +13,9 @@ export function OrderSummary({ products }: { products: Product[] }) {
     useCart.persist.rehydrate();
   }, []);
   const rows = lines.flatMap((l) => {
-    const p = products.find((x) => x.id === l.productId);
-    return p ? [{ p, qty: l.qty }] : [];
+    const { id, size } = parseLineKey(l.productId);
+    const p = products.find((x) => x.id === id);
+    return p ? [{ p: variant(p, size), qty: l.qty, key: l.productId }] : [];
   });
   const allPriced = rows.length > 0 && rows.every((r) => hasPrice(r.p));
   if (!ready) return <p>Loading…</p>;
@@ -31,8 +32,8 @@ export function OrderSummary({ products }: { products: Product[] }) {
           </tr>
         </thead>
         <tbody>
-          {rows.map(({ p, qty }) => (
-            <tr key={p.id} className="border-b border-ink-900/15">
+          {rows.map(({ p, qty, key }) => (
+            <tr key={key} className="border-b border-ink-900/15">
               <td className="py-2">{productTitle(p)}</td>
               <td className="py-2">{p.sizeLabel}</td>
               <td className="py-2 text-right">{qty}</td>

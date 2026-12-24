@@ -6,7 +6,7 @@ test("home to quiz to result to add to cart to WhatsApp link", async ({ page }) 
   page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
 
   await page.goto("/");
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Your moment, Mrennett.");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Your moment, Solo's.");
 
   // Quiz: pick the first answer each time and finish
   await page.getByRole("link", { name: "Find your scent" }).first().click();
@@ -47,5 +47,5 @@ test("cart survives a reload and quantity can change", async ({ page }) => {
 
 test("shop filter by place", async ({ page }) => {
   await page.goto("/shop?place=hands");
-  await expect(page.getByText("Showing 1 of 4 products")).toBeVisible();
+  await expect(page.getByText("Showing 3 of 10 products")).toBeVisible();
 });

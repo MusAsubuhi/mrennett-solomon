@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { MAX_QTY, cartCount, useCart } from "@/lib/cart";
-import { formatMoney, hasPrice, productTitle } from "@/lib/catalog";
+import { formatMoney, hasPrice, parseLineKey, productTitle, variant } from "@/lib/catalog";
 import type { ProductView } from "@/lib/types";
 import { buildOrderMessage } from "@/lib/whatsapp";
 import { Button } from "./Button";
@@ -28,8 +28,12 @@ export default function CartDrawer({ views, prompt }: { views: ProductView[]; pr
 
   const byId = new Map(views.map((v) => [v.product.id, v]));
   const rows = lines.flatMap((l) => {
-    const v = byId.get(l.productId);
-    return v ? [{ v, qty: l.qty }] : [];
+    const { id, size } = parseLineKey(l.productId);
+    const found = byId.get(id);
+    if (!found) return [];
+    const product = variant(found.product, size);
+    const packshot = found.sizeShots[product.sizeLabel] ?? found.packshot;
+    return [{ v: { ...found, product, packshot }, qty: l.qty, key: l.productId }];
   });
   const count = cartCount(lines);
   const allPriced = rows.length > 0 && rows.every((r) => hasPrice(r.v.product));
@@ -83,8 +87,8 @@ export default function CartDrawer({ views, prompt }: { views: ProductView[]; pr
               </div>
             ) : (
               <ul className="divide-y divide-violet-700/15">
-                {rows.map(({ v, qty }) => (
-                  <li key={v.product.id} className="flex gap-3 py-4">
+                {rows.map(({ v, qty, key }) => (
+                  <li key={key} className="flex gap-3 py-4">
                     <div className="w-20 shrink-0">
                       <SlotView slot={v.packshot} sizes="80px" className="rounded-sm" />
                     </div>
@@ -105,7 +109,7 @@ export default function CartDrawer({ views, prompt }: { views: ProductView[]; pr
                           type="button"
                           className="size-11 cursor-pointer rounded-sm border border-violet-700 text-lg text-violet-700 hover:bg-violet-100"
                           aria-label={`Decrease quantity of ${v.product.name}`}
-                          onClick={() => setQty(v.product.id, qty - 1)}
+                          onClick={() => setQty(key, qty - 1)}
                         >
                           −
                         </button>
@@ -117,14 +121,14 @@ export default function CartDrawer({ views, prompt }: { views: ProductView[]; pr
                           className="size-11 cursor-pointer rounded-sm border border-violet-700 text-lg text-violet-700 hover:bg-violet-100 disabled:opacity-40"
                           aria-label={`Increase quantity of ${v.product.name}`}
                           disabled={qty >= MAX_QTY}
-                          onClick={() => setQty(v.product.id, qty + 1)}
+                          onClick={() => setQty(key, qty + 1)}
                         >
                           +
                         </button>
                         <button
                           type="button"
                           className="ml-2 min-h-11 cursor-pointer px-2 text-sm text-violet-700 underline underline-offset-4"
-                          onClick={() => remove(v.product.id)}
+                          onClick={() => remove(key)}
                         >
                           Remove
                         </button>

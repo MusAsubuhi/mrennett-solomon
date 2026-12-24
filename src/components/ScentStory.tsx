@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getScents } from "@/lib/content";
+import { resolveSlot } from "@/lib/images";
 import type { ProductView } from "@/lib/types";
 import { Botanical } from "./Botanicals";
 import { ImageSlot } from "./ImageSlot";
@@ -9,7 +10,11 @@ import { Section, SectionHeading } from "./Section";
 
 /** Home: ingredient tiles for each scent, then each product's notes (layered only when confirmed). */
 export function ScentStory({ views, eyebrow, heading, intro }: { views: ProductView[]; eyebrow: string; heading: string; intro: string }) {
-  const scents = getScents();
+  // Ingredient tiles without a picture are left out of the live site.
+  const scents = getScents().filter((s) => {
+    const slot = resolveSlot(s.slot);
+    return slot.show === "image" || slot.hints;
+  });
   return (
     <Section tone="dark" labelledBy="scent-story">
       <SectionHeading id="scent-story" eyebrow={eyebrow} title={heading} intro={intro} />

@@ -68,7 +68,7 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-gold-500/30 pt-6 text-sm sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {year} {site.brand.name}
+            © {year} {site.brand.name} Body-love and Scents, by Mrennett Services
           </p>
           <ul className="flex gap-x-5">
             <li>

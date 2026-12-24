@@ -6,12 +6,17 @@
     "scentName": "Lavender & Orchid",
     "place": "shower",
     "sizeLabel": "500 mL",
-    "moods": ["calm"],
+    "moods": [
+      "calm"
+    ],
     "price": null,
     "priceConfirmed": false,
     "shortDescription": null,
     "howToUse": null,
-    "keyNotes": ["Lavender", "Orchid"],
+    "keyNotes": [
+      "Lavender",
+      "Orchid"
+    ],
     "notes": null,
     "notesConfirmed": false,
     "ingredients": null,
@@ -22,7 +27,245 @@
       "lifestyle": "product.shower-gel.lifestyle",
       "inUse": "product.shower-gel.in-use"
     },
-    "inStock": null
+    "inStock": null,
+    "sizes": [
+      {
+        "label": "500 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel.size-500"
+      },
+      {
+        "label": "750 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel.size-750"
+      },
+      {
+        "label": "1 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel.size-1000"
+      },
+      {
+        "label": "5 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel.size-5000"
+      }
+    ]
+  },
+  {
+    "id": "shower-gel-pink",
+    "slug": "shower-gel-pink-chiffon",
+    "name": "Shower Gel",
+    "scentName": "Pink Chiffon",
+    "place": "shower",
+    "sizeLabel": "500 mL",
+    "moods": [
+      "bright"
+    ],
+    "price": null,
+    "priceConfirmed": false,
+    "shortDescription": null,
+    "howToUse": null,
+    "keyNotes": [],
+    "notes": null,
+    "notesConfirmed": false,
+    "ingredients": null,
+    "claims": [],
+    "images": {
+      "packshot": "product.shower-gel-pink.packshot",
+      "labelDetail": "product.shower-gel-pink.label-detail",
+      "lifestyle": "product.shower-gel-pink.lifestyle",
+      "inUse": "product.shower-gel-pink.in-use"
+    },
+    "inStock": null,
+    "sizes": [
+      {
+        "label": "500 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-pink.size-500"
+      },
+      {
+        "label": "750 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-pink.size-750"
+      },
+      {
+        "label": "1 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-pink.size-1000"
+      },
+      {
+        "label": "5 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-pink.size-5000"
+      }
+    ]
+  },
+  {
+    "id": "shower-gel-passion",
+    "slug": "shower-gel-sweet-passion",
+    "name": "Shower Gel",
+    "scentName": "Sweet Passion",
+    "place": "shower",
+    "sizeLabel": "500 mL",
+    "moods": [
+      "bright"
+    ],
+    "price": null,
+    "priceConfirmed": false,
+    "shortDescription": null,
+    "howToUse": null,
+    "keyNotes": [],
+    "notes": null,
+    "notesConfirmed": false,
+    "ingredients": null,
+    "claims": [],
+    "images": {
+      "packshot": "product.shower-gel-passion.packshot",
+      "labelDetail": "product.shower-gel-passion.label-detail",
+      "lifestyle": "product.shower-gel-passion.lifestyle",
+      "inUse": "product.shower-gel-passion.in-use"
+    },
+    "inStock": null,
+    "sizes": [
+      {
+        "label": "500 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-passion.size-500"
+      },
+      {
+        "label": "750 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-passion.size-750"
+      },
+      {
+        "label": "1 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-passion.size-1000"
+      },
+      {
+        "label": "5 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-passion.size-5000"
+      }
+    ]
+  },
+  {
+    "id": "shower-gel-boss",
+    "slug": "shower-gel-big-boss",
+    "name": "Shower Gel",
+    "scentName": "Big Boss",
+    "place": "shower",
+    "sizeLabel": "500 mL",
+    "moods": [
+      "fresh"
+    ],
+    "price": null,
+    "priceConfirmed": false,
+    "shortDescription": null,
+    "howToUse": null,
+    "keyNotes": [],
+    "notes": null,
+    "notesConfirmed": false,
+    "ingredients": null,
+    "claims": [],
+    "images": {
+      "packshot": "product.shower-gel-boss.packshot",
+      "labelDetail": "product.shower-gel-boss.label-detail",
+      "lifestyle": "product.shower-gel-boss.lifestyle",
+      "inUse": "product.shower-gel-boss.in-use"
+    },
+    "inStock": null,
+    "sizes": [
+      {
+        "label": "500 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-boss.size-500"
+      },
+      {
+        "label": "750 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-boss.size-750"
+      },
+      {
+        "label": "1 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-boss.size-1000"
+      },
+      {
+        "label": "5 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-boss.size-5000"
+      }
+    ]
+  },
+  {
+    "id": "shower-gel-bubble",
+    "slug": "shower-gel-bubble-fun",
+    "name": "Shower Gel",
+    "scentName": "Bubble Fun",
+    "place": "shower",
+    "sizeLabel": "500 mL",
+    "moods": [
+      "bright"
+    ],
+    "price": null,
+    "priceConfirmed": false,
+    "shortDescription": null,
+    "howToUse": null,
+    "keyNotes": [],
+    "notes": null,
+    "notesConfirmed": false,
+    "ingredients": null,
+    "claims": [],
+    "images": {
+      "packshot": "product.shower-gel-bubble.packshot",
+      "labelDetail": "product.shower-gel-bubble.label-detail",
+      "lifestyle": "product.shower-gel-bubble.lifestyle",
+      "inUse": "product.shower-gel-bubble.in-use"
+    },
+    "inStock": null,
+    "sizes": [
+      {
+        "label": "500 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-bubble.size-500"
+      },
+      {
+        "label": "750 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-bubble.size-750"
+      },
+      {
+        "label": "1 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-bubble.size-1000"
+      },
+      {
+        "label": "5 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.shower-gel-bubble.size-5000"
+      }
+    ]
   },
   {
     "id": "hand-wash",
@@ -31,12 +274,17 @@
     "scentName": "Jasmine & Apple Blossom",
     "place": "hands",
     "sizeLabel": "300 mL",
-    "moods": ["bright"],
+    "moods": [
+      "bright"
+    ],
     "price": null,
     "priceConfirmed": false,
     "shortDescription": null,
     "howToUse": null,
-    "keyNotes": ["Jasmine", "Apple blossom"],
+    "keyNotes": [
+      "Jasmine",
+      "Apple blossom"
+    ],
     "notes": null,
     "notesConfirmed": false,
     "ingredients": null,
@@ -50,18 +298,108 @@
     "inStock": null
   },
   {
+    "id": "hand-wash-lemon",
+    "slug": "hand-wash-lemon",
+    "name": "Hand Wash",
+    "scentName": "Lemon",
+    "place": "hands",
+    "sizeLabel": "500 mL",
+    "moods": [
+      "fresh"
+    ],
+    "price": null,
+    "priceConfirmed": false,
+    "shortDescription": null,
+    "howToUse": null,
+    "keyNotes": [
+      "Lemon"
+    ],
+    "notes": null,
+    "notesConfirmed": false,
+    "ingredients": null,
+    "claims": [],
+    "images": {
+      "packshot": "product.hand-wash-lemon.packshot",
+      "labelDetail": "product.hand-wash-lemon.label-detail",
+      "lifestyle": "product.hand-wash-lemon.lifestyle",
+      "inUse": "product.hand-wash-lemon.in-use"
+    },
+    "inStock": null,
+    "sizes": [
+      {
+        "label": "500 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.hand-wash-lemon.size-500"
+      },
+      {
+        "label": "1 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.hand-wash-lemon.size-1000"
+      }
+    ]
+  },
+  {
+    "id": "hand-wash-pineapple",
+    "slug": "hand-wash-pineapple",
+    "name": "Hand Wash",
+    "scentName": "Pineapple",
+    "place": "hands",
+    "sizeLabel": "500 mL",
+    "moods": [
+      "bright"
+    ],
+    "price": null,
+    "priceConfirmed": false,
+    "shortDescription": null,
+    "howToUse": null,
+    "keyNotes": [
+      "Pineapple"
+    ],
+    "notes": null,
+    "notesConfirmed": false,
+    "ingredients": null,
+    "claims": [],
+    "images": {
+      "packshot": "product.hand-wash-pineapple.packshot",
+      "labelDetail": "product.hand-wash-pineapple.label-detail",
+      "lifestyle": "product.hand-wash-pineapple.lifestyle",
+      "inUse": "product.hand-wash-pineapple.in-use"
+    },
+    "inStock": null,
+    "sizes": [
+      {
+        "label": "500 mL",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.hand-wash-pineapple.size-500"
+      },
+      {
+        "label": "1 L",
+        "price": null,
+        "priceConfirmed": false,
+        "image": "product.hand-wash-pineapple.size-1000"
+      }
+    ]
+  },
+  {
     "id": "fabric-softener",
     "slug": "fabric-softener-lavender-comfort",
     "name": "Fabric Softener",
     "scentName": "Lavender Comfort",
     "place": "laundry",
     "sizeLabel": "750 mL",
-    "moods": ["calm"],
+    "moods": [
+      "calm"
+    ],
     "price": null,
     "priceConfirmed": false,
     "shortDescription": null,
     "howToUse": null,
-    "keyNotes": ["Lavender"],
+    "keyNotes": [
+      "Lavender"
+    ],
     "notes": null,
     "notesConfirmed": false,
     "ingredients": null,
@@ -81,12 +419,17 @@
     "scentName": "Eucalyptus & Sage",
     "place": "home",
     "sizeLabel": "100 mL",
-    "moods": ["fresh"],
+    "moods": [
+      "fresh"
+    ],
     "price": null,
     "priceConfirmed": false,
     "shortDescription": null,
     "howToUse": null,
-    "keyNotes": ["Eucalyptus", "Sage"],
+    "keyNotes": [
+      "Eucalyptus",
+      "Sage"
+    ],
     "notes": null,
     "notesConfirmed": false,
     "ingredients": null,

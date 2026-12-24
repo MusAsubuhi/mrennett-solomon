@@ -63,7 +63,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 2. Four places for a moment of your own */}
+      {/* 2. Four places to be Solo */}
       <Section labelledBy="places-title">
         <SectionHeading id="places-title" eyebrow={h.momentsEyebrow} title={h.momentsHeading} />
         <ul className="grid grid-cols-2 gap-3 md:gap-5 lg:grid-cols-4">
@@ -81,9 +81,9 @@ export default function HomePage() {
       <Section tone="alt" labelledBy="range-title">
         <SectionHeading id="range-title" eyebrow={h.rangeEyebrow} title={h.rangeHeading} />
         <div role="region" aria-label="Products" tabIndex={0} className="-mx-4 overflow-x-auto px-4 pb-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:overflow-visible lg:px-0 lg:pb-0">
-          <ul className="flex snap-x snap-mandatory gap-4 lg:grid lg:grid-cols-4 lg:gap-6">
+          <ul className="flex snap-x snap-mandatory gap-4 lg:grid lg:grid-cols-5 lg:gap-6">
             {views.map((v) => (
-              <li key={v.product.id} className="w-[68%] shrink-0 snap-start sm:w-[42%] lg:w-auto">
+              <li key={v.product.id} className="w-[68%] shrink-0 snap-start sm:w-[42%] lg:w-auto lg:min-w-0">
                 <ProductCard view={v} />
               </li>
             ))}
@@ -97,7 +97,7 @@ export default function HomePage() {
       </Section>
 
       {/* 4. Scent story */}
-      <ScentStory views={views} eyebrow={h.scentEyebrow} heading={h.scentHeading} intro={h.scentIntro} />
+      <ScentStory views={views.filter((v) => ["shower-gel", "hand-wash", "fabric-softener", "home-scent"].includes(v.product.id))} eyebrow={h.scentEyebrow} heading={h.scentHeading} intro={h.scentIntro} />
 
       {/* 5. Quiz teaser */}
       <Section labelledBy="quiz-teaser">
@@ -134,7 +134,7 @@ export default function HomePage() {
         </div>
       </Section>
 
-      {/* 7. The Mrennett promise (hidden until the owner confirms it) */}
+      {/* 7. The Solo's promise (hidden until the owner confirms it) */}
       {promiseReady ? (
         <Section tone="dark" labelledBy="promise-title">
           <SectionHeading id="promise-title" title={site.promise.heading} align="center" />
@@ -150,7 +150,7 @@ export default function HomePage() {
       ) : (
         SHOW_DEV_HINTS && (
           <Section tone="light">
-            <NeededBox label="The Mrennett promise strip is hidden. Fill content/site.json → promise and set show to true." />
+            <NeededBox label="The Solo's promise strip is hidden. Fill content/site.json → promise and set show to true." />
           </Section>
         )
       )}
@@ -161,7 +161,7 @@ export default function HomePage() {
           <div className="grid items-center gap-8 md:grid-cols-[1fr_1.2fr] md:gap-14">
             <ImageSlot id="home.story" sizes="(min-width: 768px) 40vw, 100vw" className="mx-auto w-full max-w-md rounded-sm" />
             <div>
-              <p className="eyebrow mb-2">About Mrennett</p>
+              <p className="eyebrow mb-2">About Solo&apos;s</p>
               <h2 id="story-title" className="text-4xl md:text-5xl">
                 {site.story.heading}
               </h2>

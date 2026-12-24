@@ -45,7 +45,7 @@ export const useCart = create<CartState>()(
       announce: (announcement) => set({ announcement }),
     }),
     {
-      name: "mrennett-cart",
+      name: "solos-cart",
       partialize: (s) => ({ lines: s.lines }),
       // Rehydrated in CartDrawer after mount so server and client HTML match.
       skipHydration: true,

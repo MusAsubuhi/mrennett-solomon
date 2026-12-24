@@ -3,7 +3,7 @@ import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { track } from "@/lib/analytics";
 import { useCart } from "@/lib/cart";
-import { formatMoney, hasPrice, productTitle } from "@/lib/catalog";
+import { formatMoney, hasPrice, lineKey, productTitle } from "@/lib/catalog";
 import type { ProductView, ResolvedSlot } from "@/lib/types";
 import { buildOrderMessage } from "@/lib/whatsapp";
 import { Botanical } from "./Botanicals";
@@ -39,7 +39,7 @@ export function RitualBuilder({
   const saving = subtotal !== null && discountPercent > 0 ? (subtotal * discountPercent) / 100 : 0;
   const message = buildOrderMessage(
     chosen.map((v) => ({ product: v.product, qty: 1 })),
-    { prompt, title: "a Mrennett set", discountPercent },
+    { prompt, title: "a Solo's set", discountPercent },
   );
 
   function toggle(id: string) {
@@ -122,7 +122,7 @@ export function RitualBuilder({
               disabled={chosen.length === 0}
               onClick={() => {
                 chosen.forEach((v) => {
-                  add(v.product.id, 1, productTitle(v.product));
+                  add(lineKey(v.product), 1, productTitle(v.product));
                   track("add_to_cart", { product: v.product.id });
                 });
                 setOpen(true);

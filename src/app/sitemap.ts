@@ -3,7 +3,7 @@ import { getJournalPosts, getPlaces, getProducts } from "@/lib/content";
 import { abs } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const fixed = ["/", "/shop", "/quiz", "/ritual", "/about", "/journal", "/help", "/contact", "/privacy", "/terms"];
+  const fixed = ["/", "/shop", "/quiz", "/ritual", "/distributors", "/about", "/journal", "/help", "/contact", "/privacy", "/terms"];
   const urls = [
     ...fixed,
     ...getProducts().map((p) => `/shop/${p.slug}`),

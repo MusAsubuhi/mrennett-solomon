@@ -11,6 +11,9 @@ export const productSchema = z.object({
   scentName: z.string().min(1),
   place,
   sizeLabel: z.string().min(1),
+  sizes: z
+    .array(z.object({ label: z.string().min(1), price: z.number().nonnegative().nullable(), priceConfirmed: z.boolean(), image: z.string().min(1) }))
+    .optional(),
   moods: z.array(mood).min(1),
   price: z.number().nonnegative().nullable(),
   priceConfirmed: z.boolean(),
